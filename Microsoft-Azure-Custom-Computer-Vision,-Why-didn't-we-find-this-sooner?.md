@@ -14,7 +14,18 @@ Let's start with the good and the bad of what led us here. We spent a few days r
 
 **The next step**
 
-So, after spending a bit of time on the incorrect tool's documentation, we managed to actually find a buried reference to the correct tool.
+So, after spending a bit of time on the incorrect tool's documentation, we managed to actually find a buried reference to the correct tool. 
+
+***
+
+**Begin Rant**
+
+It should not have been this difficult to find the Custom Vision page. There should be plenty of references on the Computer Vision page that talk about "Need something to fit your scenario? Check out the Custom Vision page for more information.". We are not trying to solve for Microsoft's marketing, so we won't go to far down that rabbit hole.
+
+**End Rant**
+
+***
+
 
 In comes [Microsoft Azure Custom Computer Vision](https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/).
 
