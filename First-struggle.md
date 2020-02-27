@@ -1,1 +1,0 @@
-Why does Microsoft hide its own product!!!
