@@ -1,3 +1,5 @@
+Computer Vision
+
 After talking through what we wanted to do, we started down the path of looking into [Microsoft Azure Computer Vision](https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/).
 
 The Azure Computer Vision service is pretty interesting on its own. To summarize it, you can upload an image and it attempts to identify objects and adds identifying tags to various items in the image. With every object recognition, and tag, a level of confidence is displayed as well. Out of the box, the tool is effective because Microsoft claims that it can identify more than 10,000 types of different objects.
